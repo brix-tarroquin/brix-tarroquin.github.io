@@ -1,0 +1,93 @@
+:root {
+    --bg: #f8fafc;        /* page background */
+    --text: #1f2937;      /* main text color */
+    --accent: #2563eb;    /* links, buttons, highlights */
+    --card-bg: #ffffff;   /* project cards */
+    --space: 20px;
+    --max-width: 1000px;
+    --border: #e5e7eb;    /* light gray border */
+    --accent-dark: #1e40af; /* darker shade of accent for hover/focus */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+}
+
+header {
+    background: var(--card-bg);
+    border-bottom: 1px solid var(--border);
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: var(--space);
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+#home h2 {
+    font-size: 2.5rem;
+    margin: var(--space) 0;
+}
+
+nav ul {
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space);
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    text-decoration: underline;
+}
+
+#home a,
+#home a:visited {
+    display: inline-block;
+    padding: 10px 16px;
+    color: #ffffff;
+    background: var(--accent);
+    border-radius: 6px;
+    text-decoration: none;
+}
+#home a:hover,
+#home a:focus-visible {
+    background: var(--accent-dark);
+    outline: 2px solid var(--accent-dark);
+    outline-offset: 2px;
+}
+
+section {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: var(--space);
+}
+
+@media (max-width: 600px) {
+    :root {
+        --space: 10px;
+    }
+}
